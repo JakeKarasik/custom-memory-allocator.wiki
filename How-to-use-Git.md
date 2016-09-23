@@ -10,6 +10,7 @@
 
 (if NOT on master do this)
 `$ git checkout master`
+
 `$ git checkout -b branch-name-without-spaces`
 
 ***
