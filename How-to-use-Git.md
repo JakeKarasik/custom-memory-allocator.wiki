@@ -6,9 +6,11 @@
 ## To make a new branch:
 
 (if you are on master)
+
 `$ git checkout -b branch-name-without-spaces`
 
 (if NOT on master do this)
+
 `$ git checkout master`
 
 `$ git checkout -b branch-name-without-spaces`
