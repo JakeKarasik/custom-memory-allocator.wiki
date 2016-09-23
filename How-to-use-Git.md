@@ -1,3 +1,8 @@
+## To check current branch or get current info:
+
+`$ git status`
+
+***
 ## To make a new branch:
 
 (if you are on master)
@@ -22,9 +27,3 @@
 ## To pull:
 
 `$ git pull origin master`
-
-
-***
-## To check current branch or get current info:
-
-`$ git status`
