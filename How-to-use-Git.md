@@ -16,6 +16,11 @@
 `$ git checkout -b branch-name-without-spaces`
 
 ***
+## To change branches:
+
+`$ git checkout branch-name`
+
+***
 ## To commit:
 
 `$ git add .`
