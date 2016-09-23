@@ -6,22 +6,22 @@
 ## To make a new branch:
 
 (if you are on master)
-`$ git checkout -b <branch-name-without-spaces>`
+`$ git checkout -b branch-name-without-spaces`
 
 (if NOT on master do this)
 `$ git checkout master`
-`$ git checkout -b <branch-name-without-spaces>`
+`$ git checkout -b branch-name-without-spaces`
 
 ***
 ## To commit:
 
 `$ git add .`
-`$ git commit -m "<message about commit>"`
+`$ git commit -m "message about commit"`
 
 ***
 ## To push:
 
-`$ git push origin <branch-to-push-from>`
+`$ git push origin branch-to-push-from`
 
 ***
 ## To pull:
