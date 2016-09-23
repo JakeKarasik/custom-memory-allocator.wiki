@@ -25,6 +25,6 @@
 
 
 ***
-To check current branch or get current info:
+## To check current branch or get current info:
 
 `$ git status`
