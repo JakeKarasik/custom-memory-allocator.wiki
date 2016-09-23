@@ -1,4 +1,4 @@
-To make a new branch:
+### To make a new branch:
 
 (if you are on master)
 `$ git checkout -b branch-name-without-spaces`
@@ -7,23 +7,24 @@ To make a new branch:
 `$ git checkout master`
 `$ git checkout -b branch-name-without-spaces`
 
---------------
-To commit:
+***
+### To commit:
 
 `$ git add .`
 `$ git commit -m "message about commit"`
 
---------------
-To push:
+***
+### To push:
 
 `$ git push origin branch-to-push-from`
 
---------------
-To pull:
+***
+### To pull:
 
 `$ git pull origin master`
 
---------------
+
+***
 To check current branch or get current info:
 
 `$ git status`
