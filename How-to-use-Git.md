@@ -1,29 +1,29 @@
 To make a new branch:
 
 (if you are on master)
-$ git checkout -b branch-name-without-spaces
+`$ git checkout -b branch-name-without-spaces`
 
 (if NOT on master do this)
-$ git checkout master
-$ git checkout -b branch-name-without-spaces
+`$ git checkout master`
+`$ git checkout -b branch-name-without-spaces`
 
 --------------
 To commit:
 
-$ git add .
-$ git commit -m "message about commit"
+`$ git add .`
+`$ git commit -m "message about commit"`
 
 --------------
 To push:
 
-$ git push origin branch-to-push-from
+`$ git push origin branch-to-push-from`
 
 --------------
 To pull:
 
-$ git pull origin master
+`$ git pull origin master`
 
 --------------
 To check current branch or get current info:
 
-$ git status
+`$ git status`
