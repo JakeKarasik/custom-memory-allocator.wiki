@@ -4,7 +4,8 @@
 
 $ `git status`
 
-## To make a new branch (and set current branch to the new branch):
+## To make a new branch 
+(and set current branch to the new branch):
 
 (if you are on master)
 
