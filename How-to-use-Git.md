@@ -24,6 +24,7 @@ $ `git checkout branch-name`
 ## To commit:
 
 $ `git add .`
+
 $ `git commit -m "message about commit"`
 
 ## To push:
